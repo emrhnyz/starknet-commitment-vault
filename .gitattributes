@@ -1,0 +1,15 @@
+# Playground is secondary; pin / language bar should be Cairo.
+vendor/**/* linguist-vendored=true
+vendor/**/* linguist-detectable=false
+*.ts linguist-vendored=true
+*.tsx linguist-vendored=true
+*.js linguist-vendored=true
+*.mjs linguist-vendored=true
+*.css linguist-vendored=true
+*.json linguist-generated=true
+*.svg linguist-generated=true
+*.ico linguist-generated=true
+*.md linguist-documentation=true
+*.toml linguist-documentation=true
+*.cairo linguist-detectable=true
+*.cairo linguist-language=Cairo

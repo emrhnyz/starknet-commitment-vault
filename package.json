@@ -1,0 +1,11 @@
+{
+  "name": "starknet-commitment-vault",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix vendor/web run dev",
+    "build": "npm --prefix vendor/web run build",
+    "start": "npm --prefix vendor/web run start",
+    "lint": "npm --prefix vendor/web run lint",
+    "test:contracts": "cd contracts && scarb test"
+  }
+}
